@@ -1,0 +1,137 @@
+{
+  "common": {
+    "back": "Back",
+    "continue": "Continue",
+    "searchPlaceholder": "Search shops, products, medicines...",
+    "favorites": "Favorites",
+    "helpGuide": "Help Guide",
+    "notifications": "Notifications",
+    "callShop": "Call shop",
+    "addToCart": "Add to cart",
+    "seeAll": "See all",
+    "trackOrder": "Track order",
+    "repeatOrder": "Repeat order",
+    "orderByCall": "Order by call",
+    "open": "Open",
+    "closed": "Closed",
+    "openNow": "Currently open",
+    "closedNow": "Closed now",
+    "placeDemoOrder": "Place demo order",
+    "remove": "Remove",
+    "bookService": "Book service",
+    "changeLanguage": "Change Language",
+    "changeRole": "Change Role"
+  },
+  "help": {
+    "title": "How to use ManaBazaar",
+    "subtitle": "Quick guide for new users.",
+    "step1": "Choose your language and login with phone number and OTP.",
+    "step2": "Browse categories or nearby shops on the home page.",
+    "step3": "Use search, voice, or image buttons to find products faster.",
+    "step4": "Tap the heart icon to save favorite products and shops.",
+    "step5": "Add items to cart, place the order, and track it in My Orders."
+  },
+  "landing": {
+    "brand": "ManaBazaar 2.0",
+    "title": "Rural commerce, reimagined for the next billion.",
+    "subtitle": "A premium hyperlocal platform for village shopping, delivery, and trusted small-business growth.",
+    "launchDemo": "Launch demo",
+    "badge": "Demo-ready MVP",
+    "heading": "Language-first onboarding, OTP login, and role-based commerce flows.",
+    "body": "Built for customers, shop owners, delivery partners, and admins with India-first usability.",
+    "startOnboarding": "Start onboarding",
+    "investorWalkthrough": "Investor walkthrough",
+    "monetization": "Monetization",
+    "growthTitle": "Built for venture-scale rural growth",
+    "continueToApp": "Continue to app"
+  },
+  "language": {
+    "step": "Step 1",
+    "title": "Choose your language",
+    "subtitle": "Language-first onboarding improves trust, adoption, and repeat use across rural markets."
+  },
+  "login": {
+    "step": "Step 2",
+    "title": "Login with phone number and OTP",
+    "subtitle": "For demo, use OTP 1234. This screen is structured to swap in Twilio, MSG91, or Firebase phone auth later.",
+    "secureAuth": "Secure role-ready auth",
+    "lowLiteracy": "Built for low-literacy, mobile-first use",
+    "accounts": "Demo accounts available",
+    "enterPhone": "Enter your phone number",
+    "phoneLabel": "Phone number",
+    "otpLabel": "OTP",
+    "verifyOtp": "Verify OTP",
+    "demoHint": "Try 9876543210, 9123456789, 9988776655, or 9000000001.",
+    "invalidOtp": "Invalid phone number or OTP"
+  },
+  "roles": {
+    "step": "Step 3",
+    "title": "Select your role",
+    "subtitle": "Each role gets a tailored workflow, cleaner metrics, and action-oriented screens that match real usage patterns.",
+    "customer": "Customer",
+    "customerText": "Browse nearby shops, order essentials, and track delivery.",
+    "shopOwner": "Shop Owner",
+    "shopOwnerText": "Manage inventory, orders, and analytics in one place.",
+    "deliveryPartner": "Delivery Partner",
+    "deliveryPartnerText": "Accept routes, complete orders, and view earnings.",
+    "admin": "Admin",
+    "adminText": "Approve shops, moderate content, and monitor growth.",
+    "backToLogin": "Back to login"
+  },
+  "home": {
+    "title": "manabazar",
+    "categoriesEyebrow": "Categories",
+    "categoriesTitle": "Shop by category",
+    "storesEyebrow": "Nearby Stores",
+    "storesTitle": "Shops near your location",
+    "productsEyebrow": "Products",
+    "productsTitle": "Popular products",
+    "categories": {
+      "kirana": "Kirana Stores",
+      "medical": "Medicals",
+      "agri": "Pesticides & Fertilizers"
+    }
+  },
+  "profile": {
+    "title": "Profile and trust settings",
+    "subtitle": "Manage your account, language, and role preferences.",
+    "name": "Name",
+    "phone": "Phone",
+    "language": "Language",
+    "role": "Role",
+    "customer": "Customer",
+    "shop_owner": "Shop Owner",
+    "delivery_partner": "Delivery Partner",
+    "admin": "Admin"
+  },
+  "orders": {
+    "title": "My Orders",
+    "subtitle": "Track your orders, delivery status, and order value.",
+    "repeated": "Order added again to cart"
+  },
+  "tracking": {
+    "title": "Real-time order tracking",
+    "subtitle": "Live dispatch visibility builds trust for first-time digital buyers and improves support outcomes.",
+    "mapTitle": "Live order map",
+    "mapSubtitle": "Track the rider route, shop pickup point, and your delivery address.",
+    "accepted": "Order accepted",
+    "acceptedText": "Sri Lakshmi Kirana is preparing your basket",
+    "outForDelivery": "Out for delivery",
+    "outForDeliveryText": "Partner assigned and en route",
+    "eta": "ETA",
+    "etaText": "12 minutes to your doorstep",
+    "location": "Location",
+    "locationText": "Kondapur main road, near panchayat office"
+  },
+  "cart": {
+    "title": "Cart",
+    "subtitle": "Review products and place your order.",
+    "empty": "Your cart is empty",
+    "emptyText": "Add products from the home page and they will appear here.",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "deliveryFee": "Delivery fee",
+    "total": "Total",
+    "paymentHint": "UPI, COD, and phone-assisted checkout supported"
+  }
+}
